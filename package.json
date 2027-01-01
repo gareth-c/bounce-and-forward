@@ -1,6 +1,7 @@
 {
   "name": "bounce-and-forward",
   "version": "1.0.0",
+  "license": "AGPL-3.0-only",
   "description": "SMTP daemon that accepts mail for configured users/domains, captures it, then bounces it with a permanent SMTP error. Captured mail is viewable in a password-protected web UI.",
   "type": "commonjs",
   "main": "src/index.js",
